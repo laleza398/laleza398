@@ -1,4 +1,3 @@
-
 <h1 align="center">BUILD. TEST. BREAK. SECURE.</h1>
 
 <h3 align="center">Engineering Through Experimentation</h3>
@@ -39,6 +38,8 @@ This profile will document my projects, experiments, source code, technical find
 ## Connect
 
 - **YouTube:** [Build Test Secure](https://www.youtube.com/@BuildTestSecure)
+- **X:** [@BuildTestSecure](https://x.com/BuildTestSecure)
+- **Instagram:** [@build_testsecure](https://www.instagram.com/build_testsecure/)
 - **LinkedIn:** [Lehlohonolo Molale](https://linkedin.com/in/lehlohonolo-molale-8b45813b2)
 
 ---

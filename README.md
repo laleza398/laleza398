@@ -41,6 +41,7 @@ This profile will document my projects, experiments, source code, technical find
 - **X:** [@BuildTestSecure](https://x.com/BuildTestSecure)
 - **Instagram:** [@build_testsecure](https://www.instagram.com/build_testsecure/)
 - **LinkedIn:** [Lehlohonolo Molale](https://linkedin.com/in/lehlohonolo-molale-8b45813b2)
+- **HackerRank:** [lehlohonoloisaa1](https://www.hackerrank.com/profile/lehlohonoloisaa1)
 
 ---
 
